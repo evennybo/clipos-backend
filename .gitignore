@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+.venv/
+venv/
+env/
+.env
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Temp files
+/tmp/clipos/
+*.mp3
+*.mp4
+*.wav
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Memory
+/memory/
+
+# Railway
+.railway/
